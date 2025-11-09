@@ -7,7 +7,7 @@ total = 0
 suma_propinas = []
 avg = 0
 
-informe = pd.read_csv("/Portafolio/dataSets/tips.csv")
+informe = pd.read_csv("")#Enter the dataset Here
 df = pd.DataFrame(informe)
 
 #Create the data to create the bars graphic
